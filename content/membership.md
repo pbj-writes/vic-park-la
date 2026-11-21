@@ -11,4 +11,4 @@ Membership in the Victoria Park Association helps support:
 
 Membership is open to all Victoria Park residents.
 
-👉 *[Join or renew today](https://form.jotform.com/261607223834051) to stay informed and help support our neighborhood.*
+{{< jotform id="261607223834051" >}}

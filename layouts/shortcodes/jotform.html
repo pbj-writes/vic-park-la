@@ -1,0 +1,6 @@
+{{- /* Embed a Jotform form. Usage: {{< jotform id="261607223834051" >}} */ -}}
+{{- $id := .Get "id" | default (.Get 0) -}}
+{{- if not $id }}{{ errorf "jotform shortcode needs an id (%s)" .Position }}{{ end -}}
+<div class="jotform-embed">
+  <script type="text/javascript" src="https://form.jotform.com/jsform/{{ $id }}"></script>
+</div>

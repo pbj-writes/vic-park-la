@@ -469,3 +469,14 @@ li {
     align-items: flex-start;
   }
 }
+
+/* ─── Embedded forms (Jotform) ─── */
+.jotform-embed {
+  margin: 1.5rem 0 0;
+}
+
+.jotform-embed iframe {
+  width: 100%;
+  min-width: 100%;
+  border: none;
+}
