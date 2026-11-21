@@ -27,7 +27,7 @@ For **suspicious activity or real-time emergencies**: Call **911** if you witnes
 
 ## LAPD
 
-You may have to call LADP for emergency or non-emergency incidents. Be sure to call and report all incidents and then send your incident/report number to [VPNA Leadership](https://form.jotform.com/263219126898064). 
+You may have to call LADP for emergency or non-emergency incidents. Be sure to call and report all incidents and then send your incident/report number to [VPNA Leadership](/contact/). 
 
 ☎️ LAPD Phone Numbers
 
@@ -63,6 +63,6 @@ After notifying LAPD of any incident, you may contact Brystone Security for assi
 3. Call 3-1-1 from within Los Angeles
 
 > 💡 Tip
-> Be as specific as possible when submitting a request and save your Service Request (SR) number for follow-up and share with our Communications team if items are not resolved in a timely fashion. Once submitted, send your incident report to [VPNA Leadership](https://form.jotform.com/263219126898064) so we can track your request #s & details for our neighborhood log. 
+> Be as specific as possible when submitting a request and save your Service Request (SR) number for follow-up and share with our Communications team if items are not resolved in a timely fashion. Once submitted, send your incident report to [VPNA Leadership](/contact/) so we can track your request #s & details for our neighborhood log. 
 
 We periodically share best practices and neighborhood-specific guidance to help residents submit effective requests.

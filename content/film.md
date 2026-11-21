@@ -23,4 +23,4 @@ All filming permits are issued by the City of Los Angeles Film Office. The Assoc
 * 9-1-1 (2018 episode) - 2143 S. Victoria Avenue 
 * Modern Family (2012 episode) - The interior of 4311 Victoria Park Drive was used in the episode "Open House of Horrors". (The exterior was shot at the Miller and Herriott House in North University Park.)
 
-👉 *For filming inquiries and liaison contact information, please reach out through our [Contact](https://form.jotform.com/263219126898064) page.*
+👉 *For filming inquiries and liaison contact information, please reach out through our [Contact](/contact/) page.*
