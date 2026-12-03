@@ -71,6 +71,6 @@ We periodically share best practices and neighborhood-specific guidance to help 
 
 **Phone: 888-452-7381**
 
-**Website: [LA Animal Services – Wildlife Resources](https://www.laanimalservices.com/Wildlife?utm_source=chatgpt.com)**
+**Website: [LA Animal Services – Wildlife Resources](https://www.laanimalservices.com/Wildlife)**
 
-**LA County Coyote Reporting: [Coyote Safety & Reporting](https://acwm.lacounty.gov/coyotes/?utm_source=chatgpt.com)**
+**LA County Coyote Reporting: [Coyote Safety & Reporting](https://acwm.lacounty.gov/coyotes/)**
