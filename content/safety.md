@@ -66,3 +66,11 @@ After notifying LAPD of any incident, you may contact Brystone Security for assi
 > Be as specific as possible when submitting a request and save your Service Request (SR) number for follow-up and share with our Communications team if items are not resolved in a timely fashion. Once submitted, send your incident report to [VPNA Leadership](/contact/) so we can track your request #s & details for our neighborhood log. 
 
 We periodically share best practices and neighborhood-specific guidance to help residents submit effective requests.
+
+## Coyote sightings or aggressive behavior – LA Animal Services
+
+**Phone: 888-452-7381**
+
+**Website: [LA Animal Services – Wildlife Resources](https://www.laanimalservices.com/Wildlife?utm_source=chatgpt.com)**
+
+**LA County Coyote Reporting: [Coyote Safety & Reporting](https://acwm.lacounty.gov/coyotes/?utm_source=chatgpt.com)**
