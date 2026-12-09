@@ -1,22 +1,33 @@
 {{ define "main" }}
 <div class="page-content">
   <div class="container">
-    <div class="page-layout">
+    {{- /* front matter toc: false = no TOC; toc: inline = TOC at the top of the page instead of the sidebar */}}
+    {{- $tocMode := .Params.toc }}
+    {{- $showToc := and (ne $tocMode false) (ne $tocMode "inline") }}
+    <div class="page-layout{{ if not $showToc }} page-layout--no-toc{{ end }}">
       <div class="page-main">
         <h1>{{ .Title }}</h1>
         <hr class="page-divider">
+        {{ if eq $tocMode "inline" }}{{ with .TableOfContents }}
+        <div class="toc-inline">
+          <div class="toc-inner">
+            <p class="toc-title">On this page</p>
+            {{ . }}
+          </div>
+        </div>
+        {{ end }}{{ end }}
         <div class="page-body">
           {{ .Content }}
         </div>
       </div>
-      {{ with .TableOfContents }}
+      {{ if $showToc }}{{ with .TableOfContents }}
       <aside class="page-toc">
         <div class="toc-inner">
           <p class="toc-title">On this page</p>
           {{ . }}
         </div>
       </aside>
-      {{ end }}
+      {{ end }}{{ end }}
     </div>
   </div>
 </div>

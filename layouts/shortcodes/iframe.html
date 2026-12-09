@@ -1,0 +1,10 @@
+{{- /* Embed an external page. Usage: {{< iframe src="https://vpna.lovable.app/" height="800" title="Member Directory" >}}. Use height="full" to fill the window. */ -}}
+{{- $src := .Get "src" | default (.Get 0) -}}
+{{- if not $src }}{{ errorf "iframe shortcode needs a src (%s)" .Position }}{{ end -}}
+{{- $height := .Get "height" | default "800" -}}
+{{- $title := .Get "title" | default "Embedded content" -}}
+{{- /* height="full" fills the browser window (minus the top nav) instead of a fixed pixel height */ -}}
+{{- $full := eq $height "full" -}}
+<div class="iframe-embed{{ if $full }} iframe-embed--full{{ end }}">
+  <iframe src="{{ $src }}" title="{{ $title }}" width="100%"{{ if not $full }} height="{{ $height }}"{{ end }} style="border:0" loading="lazy" allow="clipboard-write"></iframe>
+</div>
