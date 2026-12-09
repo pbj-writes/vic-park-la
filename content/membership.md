@@ -1,5 +1,5 @@
 ---
-title: Join or Renew Membership
+title: Membership
 toc: inline
 ---
 Membership in the Victoria Park Association helps support:
@@ -12,9 +12,9 @@ Membership in the Victoria Park Association helps support:
 
 Membership is open to all Victoria Park residents.
 
-## Sign Up Form
-{{< jotform id="261607223834051" >}}
-
 ## Member Directory
 
 {{< iframe src="https://vpna.lovable.app/" height="full" title="Victoria Park Member Directory" >}}
+
+## Join Form
+{{< jotform id="261607223834051" >}}
